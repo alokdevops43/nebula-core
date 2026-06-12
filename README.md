@@ -1,1 +1,1 @@
-# nebula-core!
+# nebula-core
